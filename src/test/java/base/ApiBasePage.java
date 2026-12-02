@@ -7,8 +7,8 @@ import org.testng.annotations.BeforeClass;
 public class ApiBasePage {
 
     protected static final String BASE_URI = "https://dev.emeli.in.ua/wp-json/wp/v2";
-    protected static final String USERNAME = "admin";
-    protected static final String PASSWORD = "Engineer_123";
+    protected static final String USERNAME = System.getenv("WP_USERNAME");
+    protected static final String PASSWORD = System.getenv("WP_PASSWORD");
 
     @BeforeClass
     public static void setup() {
