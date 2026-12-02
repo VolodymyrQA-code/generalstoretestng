@@ -16,7 +16,7 @@ public class WordPressPostCRUDTest {
     public void setup() {
         RestAssured.baseURI = "https://dev.emeli.in.ua/wp-json/wp/v2";
         RestAssured.authentication = RestAssured.preemptive()
-                .basic("admin", "Engineer_123");
+                  .basic(System.getenv("WP_USERNAME"), System.getenv("WP_PASSWORD"));
     }
 
     @Test(priority = 1)
